@@ -94,8 +94,6 @@
     <button onclick="scrollToSection('projects')">Projects</button>
     <button onclick="scrollToSection('certifications')">Certifications</button>
     <button onclick="scrollToSection('resume')">Resume</button>
-    <button onclick="scrollToSection('subjects')">Subjects</button>
-    <button onclick="scrollToSection('timetable')">Timetable</button>
     <button onclick="scrollToSection('contact')">Contact</button>
   </div>
 
@@ -150,119 +148,6 @@
     <h2>Resume</h2>
     <a href="usharesume.pdf" download>MY Resume</a>
   </section>
-
-  <section id="subjects" class="section">
-    <h2>Subjects</h2>
-    <ul>
-      <li>Machine Learning</li>
-      <li>Database Management Systems</li>
-      <li>Digital Logic and Computer Organization</li>
-      <li>Discrete Mathematics and Graph Theory</li>
-      <li>Operating Systems</li>
-      <li>Design Thinking and Innovation</li>
-      <li>Environmental Science</li>
-      <li>Life Skills (Quant, Verbal, Reasoning)</li>
-    </ul>
-    <h3>Labs</h3>
-    <ul>
-      <li><a href="MACHINE LEARNING LAB.pdf" target="_blank">Machine Learning Lab</a></li>
-      <li><a href="DATABASE MANAGEMENT SYSTEMS LAB.pdf" target="_blank">Database Management Systems Lab</a></li>
-      <li><a href="FULL STACK DEVELOPMENT.pdf" target="_blank">Full Stack Development Lab</a></li>
-    </ul>
-  </section>
-
-  <section id="timetable" class="section">
-    <h2>Timetable</h2>
-    <div class="header">
-      <center>
-        <h2>VASIREDDY VENKATADRI INSTITUTE OF TECHNOLOGY</h2>
-        <h3>DEPARTMENT OF CSE - ARTIFICIAL INTELLIGENCE & MACHINE LEARNING</h3>
-      </center>
-      <h3>II B.Tech II Semester TIMETABLE</h3>
-      <p>Academic Year: 2024-25 Semester II </p>
-      <p>Room No: N-517 &nbsp;&nbsp; Class Teacher: Mr. A. Janardhan Rao &nbsp;&nbsp; Section: CSM-C</p>
-    </div>
-    <table>
-      <tr>
-        <th>WEEK/ HOUR</th>
-        <th>08:20-09:15</th>
-        <th>09:15-10:10</th>
-        <th>10:10-10:20</th>
-        <th>10:20-11:15</th>
-        <th>11:15-12:10</th>
-        <th>12:10-12:50</th>
-        <th>12:50-1.40</th>
-        <th>1.40-2.25</th>
-        <th>2.25-2.35</th>
-        <th>2.35-3.25</th>
-        <th>3.25-3.55</th>
-      </tr>
-      <tr>
-        <td>MON</td>
-        <td colspan="2">DBMS Lab (N-416)</td>
-        <td rowspan="6">BREAK</td>
-        <td>ML</td>
-        <td>ES</td>
-        <td rowspan="6">LUNCH BREAK</td>
-        <td>DMGT</td>
-        <td>DLCO</td>
-        <td rowspan="6">BREAK</td>
-        <td>ML</td>
-        <td>AL</td>
-      </tr>
-      <tr>
-        <td>TUE</td>
-        <td>OT</td>
-        <td>DBMS</td>
-        <td>DMGT</td>
-        <td>DLCO</td>
-        <td>DT</td>
-        <td>DLCO</td>
-        <td colspan="2">AL</td>
-      </tr>
-      <tr>
-        <td>WED</td>
-        <td>ML</td>
-        <td>ES</td>
-        <td>DLCO</td>
-        <td>DMGT</td>
-        <td colspan="2">DBMS</td>
-        <td>FSD-1</td>
-        <td>AL</td>
-      </tr>
-      <tr>
-        <td>THU</td>
-        <td colspan="2">FSD-1 Lab (GC Lab)</td>
-        <td>DT</td>
-        <td>DLCO</td>
-        <td>ML</td>
-        <td>DMGT</td>
-        <td>DBMS</td>
-        <td>AL</td>
-      </tr>
-      <tr>
-        <td>FRI</td>
-        <td>Verbal</td>
-        <td>Quant</td>
-        <td colspan="2">ML Lab (C-106)</td>
-        <td>DBMS</td>
-        <td>DLCO</td>
-        <td colspan="2">CLUBS</td>
-      </tr>
-      <tr>
-        <td>SAT</td>
-        <td>ES</td>
-        <td>DT</td>
-        <td>ML</td>
-        <td>OT</td>
-        <td>COUNSELING</td>
-        <td>DBMS</td>
-        <td>DMGT</td>
-        <td>AL</td>
-      </tr>
-    </table>
-  </section>
-
   <section id="contact" class="section">
     <h2>Contact</h2>
     <p>Email: rusharani2k6@gmail.com</p>
